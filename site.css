@@ -152,6 +152,11 @@ a { color: inherit; }
 .foot .mark b { font-size: 44px; }
 .foot .mark span { color: #a3a3a3; }
 .foot p { margin: 0; font-size: 14px; color: #a3a3a3; max-width: 40em; }
+/* реквизиты владельца и политика (юр-блок, 7 декабря 2026) */
+.foot .legal { flex-basis: 100%; border-top: 1px solid #333; padding-top: 24px; }
+.foot .legal p { margin: 0 0 6px; font-size: 14px; line-height: 1.6; color: #a3a3a3; max-width: none; }
+.foot .legal a { color: var(--v-canvas); text-underline-offset: 3px; }
+.foot .legal .pol { display: inline-flex; align-items: center; min-height: 48px; }
 
 /* мобильная панель */
 .dock { display: none; }
